@@ -12,9 +12,8 @@ class MainScreen extends StatefulWidget {
 }
 
 class _MainScreenState extends State<MainScreen> {
-  // TODO 1 variable
+  //TODO 1 variabel
   int _currentIndex = 0;
-
   final List<Widget> _children = [
     HomeScreen(),
     SearchScreen(),
@@ -25,34 +24,33 @@ class _MainScreenState extends State<MainScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      // TODO 2 body
+      //TODO 2 body
       body: _children[_currentIndex],
-      // TODO 3
       bottomNavigationBar: Theme(
         data: Theme.of(context).copyWith(canvasColor: Colors.deepPurple[50]),
         child: BottomNavigationBar(
           currentIndex: _currentIndex,
-          onTap: (index) {
+          onTap: (value) {
             setState(() {
-              _currentIndex = index;
+              _currentIndex = value;
             });
           },
           items: [
             BottomNavigationBarItem(
               icon: Icon(Icons.home, color: Colors.deepPurple),
-              label: 'Home',
+              label: "Home",
             ),
             BottomNavigationBarItem(
               icon: Icon(Icons.search, color: Colors.deepPurple),
-              label: 'Search',
+              label: "Search",
             ),
             BottomNavigationBarItem(
               icon: Icon(Icons.favorite, color: Colors.deepPurple),
-              label: 'Favorite',
+              label: "Favorit",
             ),
             BottomNavigationBarItem(
               icon: Icon(Icons.person, color: Colors.deepPurple),
-              label: 'Profile',
+              label: "Profile",
             ),
           ],
           selectedItemColor: Colors.deepPurple,
@@ -60,7 +58,8 @@ class _MainScreenState extends State<MainScreen> {
           showUnselectedLabels: true,
         ),
       ),
-      // TODO 4
+      //TODO 3
+      //TODO 4
     );
   }
 }
