@@ -1,5 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a55ad826-a7b0-4478-9430-3ce6de8d60ad" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/lib/screens/favorite_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/screens/main_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Dart_SDK.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/Dart_SDK.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/main.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/main.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/profile_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/profile_screen.dart" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
   <component name="FileEditorManager">
     <leaf>
       <file leaf-file-name="main.dart" pinned="false" current-in-tab="true">
@@ -13,24 +30,139 @@
       </file>
     </leaf>
   </component>
-  <component name="ToolWindowManager">
-    <editor active="true" />
-    <layout>
-      <window_info id="Project" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
-    </layout>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Dart File" />
+      </list>
+    </option>
   </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.2080542531807628E-188" />
+      <entry key="S2" value="1.1625884745857138E-47" />
+      <entry key="S5" value="2.2805761303142386E-19" />
+      <entry key="S10" value="6.598505068178969E-10" />
+      <entry key="S30" value="0.0013747503716424463" />
+      <entry key="S60" value="0.05411565616190939" />
+      <entry key="M2" value="0.513153253651136" />
+      <entry key="M5" value="4.862903286607624" />
+      <entry key="M10" value="15.073281491139701" />
+      <entry key="M15" value="24.409158276663057" />
+      <entry key="M30" value="42.51404706864125" />
+      <entry key="H1" value="57.76338955378233" />
+      <entry key="H2" value="67.81896945997896" />
+      <entry key="H4" value="73.61542789336922" />
+      <entry key="D1" value="78.8923962121859" />
+      <entry key="W1" value="79.84066869761489" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000000002836" />
+      <entry key="S10" value="1.0000007514869365" />
+      <entry key="S30" value="1.0151001053303683" />
+      <entry key="S60" value="1.1974563607881914" />
+      <entry key="M2" value="1.885875104131189" />
+      <entry key="M5" value="5.460877450207039" />
+      <entry key="M10" value="13.120085320752203" />
+      <entry key="M15" value="19.914403797691353" />
+      <entry key="M30" value="32.669620061374445" />
+      <entry key="H1" value="43.111564957985124" />
+      <entry key="H2" value="49.886850113635475" />
+      <entry key="H4" value="53.7593951555324" />
+      <entry key="D1" value="57.26610231965475" />
+      <entry key="W1" value="57.89447152432432" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.6445722373848769E-4" />
+      <entry key="MS500" value="0.17506954011090056" />
+      <entry key="S2" value="0.6468486077450393" />
+      <entry key="S5" value="0.8400808000857805" />
+      <entry key="S10" value="0.9165599108691435" />
+      <entry key="S30" value="0.9873937815646713" />
+      <entry key="S60" value="1.2334333473372174" />
+      <entry key="M2" value="2.3809979909116565" />
+      <entry key="M5" value="10.292891418425807" />
+      <entry key="M10" value="28.15400628265594" />
+      <entry key="M15" value="44.284205841668204" />
+      <entry key="M30" value="75.1522444585618" />
+      <entry key="H1" value="100.8545788616192" />
+      <entry key="H2" value="117.69413920332372" />
+      <entry key="H4" value="127.36855906723858" />
+      <entry key="D1" value="136.15739081862563" />
+      <entry key="W1" value="137.73498034934886" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="3Mp5kyavZbyorfDOhcy6h3yRfvX" />
   <component name="ProjectView">
-    <navigator currentView="ProjectPane" proportions="" version="1">
-    </navigator>
+    <navigator currentView="ProjectPane" proportions="" version="1" />
     <panes>
       <pane id="ProjectPane">
         <option name="show-excluded-files" value="false" />
       </pane>
     </panes>
   </component>
-  <component name="PropertiesComponent">
-    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
-    <property name="dart.analysis.tool.window.force.activate" value="true" />
-    <property name="show.migrate.to.gradle.popup" value="false" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Flutter.main.dart.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "dart.analysis.tool.window.visible": "false",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "io.flutter.reload.alreadyRun": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "dart.settings",
+    "settings.editor.splitter.proportion": "0.26418787",
+    "show.migrate.to.gradle.popup": "false"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.353" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a55ad826-a7b0-4478-9430-3ce6de8d60ad" name="Changes" comment="" />
+      <created>1796034818877</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796034818877</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="ToolWindowManager">
+    <editor active="true" />
+    <layout>
+      <window_info id="Project" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
+    </layout>
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
 </project>
