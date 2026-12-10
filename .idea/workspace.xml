@@ -5,12 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a55ad826-a7b0-4478-9430-3ce6de8d60ad" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/lib/screens/favorite_screen.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lib/screens/main_screen.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Dart_SDK.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/Dart_SDK.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Flutter_Plugins.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/Flutter_Plugins.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lib/main.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/main.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/detail_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/detail_screen.dart" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lib/screens/profile_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/profile_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,67 +43,67 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.2080542531807628E-188" />
-      <entry key="S2" value="1.1625884745857138E-47" />
-      <entry key="S5" value="2.2805761303142386E-19" />
-      <entry key="S10" value="6.598505068178969E-10" />
-      <entry key="S30" value="0.0013747503716424463" />
-      <entry key="S60" value="0.05411565616190939" />
-      <entry key="M2" value="0.513153253651136" />
-      <entry key="M5" value="4.862903286607624" />
-      <entry key="M10" value="15.073281491139701" />
-      <entry key="M15" value="24.409158276663057" />
-      <entry key="M30" value="42.51404706864125" />
-      <entry key="H1" value="57.76338955378233" />
-      <entry key="H2" value="67.81896945997896" />
-      <entry key="H4" value="73.61542789336922" />
-      <entry key="D1" value="78.8923962121859" />
-      <entry key="W1" value="79.84066869761489" />
+      <entry key="MS100" value="1.0028397900728911" />
+      <entry key="MS500" value="1.3094975727093614" />
+      <entry key="S2" value="1.7458720133457362" />
+      <entry key="S5" value="1.8893389144521888" />
+      <entry key="S10" value="1.9470496530529053" />
+      <entry key="S30" value="2.621017527057993" />
+      <entry key="S60" value="5.287341744260909" />
+      <entry key="M2" value="11.724793747077882" />
+      <entry key="M5" value="23.969135634875414" />
+      <entry key="M10" value="35.737390501028486" />
+      <entry key="M15" value="45.50866594924888" />
+      <entry key="M30" value="66.80965302948192" />
+      <entry key="H1" value="87.54213902812812" />
+      <entry key="H2" value="102.5332639697199" />
+      <entry key="H4" value="111.62356730241451" />
+      <entry key="D1" value="120.17311027073364" />
+      <entry key="W1" value="121.73651372057593" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0000000000002836" />
-      <entry key="S10" value="1.0000007514869365" />
-      <entry key="S30" value="1.0151001053303683" />
-      <entry key="S60" value="1.1974563607881914" />
-      <entry key="M2" value="1.885875104131189" />
-      <entry key="M5" value="5.460877450207039" />
-      <entry key="M10" value="13.120085320752203" />
-      <entry key="M15" value="19.914403797691353" />
-      <entry key="M30" value="32.669620061374445" />
-      <entry key="H1" value="43.111564957985124" />
-      <entry key="H2" value="49.886850113635475" />
-      <entry key="H4" value="53.7593951555324" />
-      <entry key="D1" value="57.26610231965475" />
-      <entry key="W1" value="57.89447152432432" />
+      <entry key="MS100" value="3.247390655685229E-10" />
+      <entry key="MS500" value="0.012656304275500711" />
+      <entry key="S2" value="0.3354105562205653" />
+      <entry key="S5" value="0.6459975674914263" />
+      <entry key="S10" value="0.8044191359239703" />
+      <entry key="S30" value="1.0962500669619248" />
+      <entry key="S60" value="1.7731575340479484" />
+      <entry key="M2" value="3.1134149481529514" />
+      <entry key="M5" value="5.947502122887442" />
+      <entry key="M10" value="11.021181399339834" />
+      <entry key="M15" value="16.749201522234813" />
+      <entry key="M30" value="30.481835331717406" />
+      <entry key="H1" value="44.19462283828558" />
+      <entry key="H2" value="54.128926738942546" />
+      <entry key="H4" value="60.144743427433646" />
+      <entry key="D1" value="65.7940499374741" />
+      <entry key="W1" value="66.82609704123152" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.6445722373848769E-4" />
-      <entry key="MS500" value="0.17506954011090056" />
-      <entry key="S2" value="0.6468486077450393" />
-      <entry key="S5" value="0.8400808000857805" />
-      <entry key="S10" value="0.9165599108691435" />
-      <entry key="S30" value="0.9873937815646713" />
-      <entry key="S60" value="1.2334333473372174" />
-      <entry key="M2" value="2.3809979909116565" />
-      <entry key="M5" value="10.292891418425807" />
-      <entry key="M10" value="28.15400628265594" />
-      <entry key="M15" value="44.284205841668204" />
-      <entry key="M30" value="75.1522444585618" />
-      <entry key="H1" value="100.8545788616192" />
-      <entry key="H2" value="117.69413920332372" />
-      <entry key="H4" value="127.36855906723858" />
-      <entry key="D1" value="136.15739081862563" />
-      <entry key="W1" value="137.73498034934886" />
+      <entry key="MS100" value="0.5787934023289253" />
+      <entry key="MS500" value="1.1103137707060189" />
+      <entry key="S2" value="1.6531775285536545" />
+      <entry key="S5" value="1.8462538858747939" />
+      <entry key="S10" value="1.9268610918339066" />
+      <entry key="S30" value="2.8870875487476995" />
+      <entry key="S60" value="6.392999937345719" />
+      <entry key="M2" value="14.366395031773234" />
+      <entry key="M5" value="29.655244984123097" />
+      <entry key="M10" value="46.59710806351577" />
+      <entry key="M15" value="62.134717150956156" />
+      <entry key="M30" value="97.21450609325227" />
+      <entry key="H1" value="131.69129863149612" />
+      <entry key="H2" value="156.6370324501863" />
+      <entry key="H4" value="171.7550098233858" />
+      <entry key="D1" value="185.9648315747401" />
+      <entry key="W1" value="188.56227519680382" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 8
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 8
+}</component>
   <component name="ProjectId" id="3Mp5kyavZbyorfDOhcy6h3yRfvX" />
   <component name="ProjectView">
     <navigator currentView="ProjectPane" proportions="" version="1" />
@@ -116,28 +117,28 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Flutter.main.dart.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "dart.analysis.tool.window.visible": "false",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "io.flutter.reload.alreadyRun": "true",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "dart.settings",
-    "settings.editor.splitter.proportion": "0.26418787",
-    "show.migrate.to.gradle.popup": "false"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Flutter.main.dart.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;io.flutter.reload.alreadyRun&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;dart.settings&quot;,
+    &quot;settings.editor.splitter.proportion&quot;: &quot;0.26418787&quot;,
+    &quot;show.migrate.to.gradle.popup&quot;: &quot;false&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>

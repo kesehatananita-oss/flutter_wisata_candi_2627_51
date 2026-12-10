@@ -4,13 +4,10 @@ import 'package:flutter_wisata_candi_2627_51/providers/favorite_provider.dart';
 import 'package:flutter_wisata_candi_2627_51/screens/profile_screen.dart';
 import 'package:provider/provider.dart';
 
-
-
 class DetailScreen extends StatelessWidget {
   final Candi candi;
 
   const DetailScreen({super.key, required this.candi});
-
 
   @override
   Widget build(BuildContext context) {

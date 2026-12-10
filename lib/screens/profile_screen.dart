@@ -20,6 +20,9 @@ class _ProfileScreenState extends State<ProfileScreen> {
   void signIn(){
     setState(() {
       isSignedIn=true;
+      userName = 'budi';
+      fullName = 'Budi Santoso';
+      favoriteCandiCount = 3;
     });
   }
 

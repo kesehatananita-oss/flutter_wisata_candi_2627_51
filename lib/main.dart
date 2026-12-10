@@ -47,6 +47,12 @@ class MyApp extends StatelessWidget {
       //   colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       // ),
       home: SignUpScreen(),
+      initialRoute: '/',
+      routes: {
+        '/homescreen': (context) => const HomeScreen(),
+        '/signin' : (context) => const SignInScreen(),
+        '/signup' : (context) => const SignUpScreen(),
+      },
     );
   }
 }
